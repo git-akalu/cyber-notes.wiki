@@ -1,3 +1,4 @@
 # Docker CLIs
 
-Docker-compose -v // version
+-check docker compose version:
+Docker-compose -v  
