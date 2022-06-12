@@ -21,6 +21,8 @@ According to Cisco, an interface index value is a unique identifying number for 
 17. \\.\USBPcap2 (USBPcap2)
 18. \\.\USBPcap3 (USBPcap3)
 19. \\.\USBPcap4 (USBPcap4)
+
+
 **Exam:**
 **PS C:\Program Files\Wireshark> .\tshark.exe -i 7 -w C:\Users\facea\Desktop\NETWORK-Testing\ws2**
 _It is possible for interface number to change if new ones are added or subtracted. Interface name is less likely to change, so prefer it in scripts._
