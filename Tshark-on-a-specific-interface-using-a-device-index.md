@@ -36,7 +36,11 @@ _route | awk '/^default|^0.0.0.0/{print $NF}'_
 
 **Exam:**
 **PS C:\Program Files\Wireshark> .\tshark.exe -i "VMware Network Adapter VMnet8"**
- Capturing on 'VMware Network Adapter VMnet8'
+ 
+Capturing on 'VMware Network Adapter VMnet8'
+
        1   0.000000 192.168.72.1 → 239.255.255.250 SSDP 217 54689 1900 239.255.255.250:1900 M-SEARCH * HTTP/1.1
+
        2   0.019127 192.168.72.1 → 239.255.255.250 SSDP 216 54695 1900 239.255.255.250:1900 M-SEARCH * HTTP/1.1
+
        3   0.560220 192.168.72.134 → 31.6.70.71   TLSv1.2 590 40126 9001  Application Data
