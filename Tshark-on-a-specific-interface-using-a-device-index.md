@@ -12,17 +12,6 @@ According to Cisco, an interface index value is a unique identifying number for 
 7. \Device\NPF_{7E4BEDC8-FFC3-48AA-B37E-C278E1B796A3} (VMware Network Adapter VMnet8)
 8. \Device\NPF_{803DB62B-503C-439E-A830-AB4F61D60DF7} (Network Bridge)
 9. \Device\NPF_{F25AE2E0-B22E-4A47-ADA1-8FD21B3F19E7} (VMware Network Adapter VMnet1)
-10. \Device\NPF_{5DFBDFB8-50AF-4E38-8745-2129E99138E8} (Local Area Connection* 10)
-11. \Device\NPF_{86C163EF-20C6-4600-8A58-BC97E3232A76} (VMware Network Adapter VMnet10)
-12. \Device\NPF_{2AF5880A-D405-4173-85B3-30ADE1B68739} (VirtualBox Host-Only Network)
-13. \Device\NPF_Loopback (Adapter for loopback traffic capture)
-14. \Device\NPF_{EE5D9853-FAF1-400B-A061-9082FD4E1E58} (Local Area Connection)
-15. \Device\NPF_{9593AD7B-F25A-4238-852B-4652F6101715} (Local Area Connection 2)
-16. \\.\USBPcap1 (USBPcap1)
-17. \\.\USBPcap2 (USBPcap2)
-18. \\.\USBPcap3 (USBPcap3)
-19. \\.\USBPcap4 (USBPcap4)
-
 
 **Exam:1**
 
@@ -47,4 +36,4 @@ Capturing on 'VMware Network Adapter VMnet8'
 
        2   0.019127 192.168.72.1 → 239.255.255.250 SSDP 216 54695 1900 239.255.255.250:1900 M-SEARCH * HTTP/1.1
 
-       3   0.560220 192.168.72.134 → 31.6.70.71   TLSv1.2 590 40126 9001  Application Data
+    
