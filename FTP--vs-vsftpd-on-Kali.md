@@ -4,6 +4,7 @@ FTP is already installed in a kali as a client, however, per Wikipedia, vsftpd, 
 
 ┌──(kali㉿kali)-[~/Desktop]
 **└─$ ftp localhost**
+
 Trying [::1]:21 ...
 ftp: Can't connect to `::1:21': Connection refused
 Trying 127.0.0.1:21 ...
@@ -13,16 +14,19 @@ ftp: Can't connect to `localhost:ftp'
 # install vsftpd:
 
 ┌──(kali㉿kali)-[~/Desktop]
+
 └─$ sudo apt install vsftpd
 
 # start vsftpd:
 
 ┌──(kali㉿kali)-[~/Desktop]
+
 └─$ service vsftpd start  
 
 # check if it is running:
 
 ┌──(kali㉿kali)-[~/Desktop]
+
 └─$ service vsftpd status
 
 **Now any FTP client can FTP to the above host as it has the vsftpd server running.** 
