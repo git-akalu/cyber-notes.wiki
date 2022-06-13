@@ -1,6 +1,4 @@
-FTP is already installed in a kali as a client, however, per Wikipedia, vsftpd, (or very secure FTP daemon),[[1]](https://en.wikipedia.org/wiki/Vsftpd#cite_note-1) is an [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) server for [Unix-like](https://en.wikipedia.org/wiki/Unix-like) systems, including [Linux](https://en.wikipedia.org/wiki/Linux).
-
-vsftpd needs to be installed for external host to FTP to a local host.
+FTP is already installed in a kali as a client, however, per Wikipedia, vsftpd, which is (or very secure FTP daemon),[[1]](https://en.wikipedia.org/wiki/Vsftpd#cite_note-1) is an [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) server for [Unix-like](https://en.wikipedia.org/wiki/Unix-like) systems, including [Linux](https://en.wikipedia.org/wiki/Linux). vsftpd needs to be installed for external host to FTP to a local host.
 
 run the following to see if vsftpd is installed:
 
