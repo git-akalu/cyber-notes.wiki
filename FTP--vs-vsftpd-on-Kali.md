@@ -51,20 +51,20 @@ ftp>
 tp> help
 Commands may be abbreviated.  Commands are:
 
-!               delete          hash            mlsd            pdir            remopts         struct
-$               dir             help            mlst            pls             rename          sunique
-account         disconnect      idle            mode            pmlsd           reset           system
-append          edit            image           modtime         preserve        restart         tenex
-ascii           epsv            lcd             more            progress        rhelp           throttle
-bell            epsv4           less            mput            prompt          rmdir           trace
-binary          epsv6           lpage           mreget          proxy           rstatus         type
-bye             exit            lpwd            msend           put             runique         umask
-case            features        ls              newer           pwd             send            unset
-cd              fget            macdef          nlist           quit            sendport        usage
-cdup            form            mdelete         nmap            quote           set             user
-chmod           ftp             mdir            ntrans          rate            site            verbose
-close           gate            mget            open            rcvbuf          size            xferbuf
-cr              get             mkdir           page            recv            sndbuf          ?
-debug           glob            mls             passive         reget           status
+1. !               delete          hash            mlsd            pdir            remopts         struct
+1. $               dir             help            mlst            pls             rename          sunique
+1. account         disconnect      idle            mode            pmlsd           reset           system
+1. append          edit            image           modtime         preserve        restart         tenex
+1. ascii           epsv            lcd             more            progress        rhelp           throttle
+1. bell            epsv4           less            mput            prompt          rmdir           trace
+1. binary          epsv6           lpage           mreget          proxy           rstatus         type
+1. bye             exit            lpwd            msend           put             runique         umask
+1. case            features        ls              newer           pwd             send            unset
+1. cd              fget            macdef          nlist           quit            sendport        usage
+1. cdup            form            mdelete         nmap            quote           set             user
+1. chmod           ftp             mdir            ntrans          rate            site            verbose
+1. close           gate            mget            open            rcvbuf          size            xferbuf
+1. cr              get             mkdir           page            recv            sndbuf          ?
+1. debug           glob            mls             passive         reget           status
 
 
