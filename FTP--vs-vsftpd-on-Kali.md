@@ -1,1 +1,31 @@
 FTP is already installed in a kali as a client, however, per Wikipedia, vsftpd, (or very secure FTP daemon),[[1]](https://en.wikipedia.org/wiki/Vsftpd#cite_note-1) is an [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) server for [Unix-like](https://en.wikipedia.org/wiki/Unix-like) systems, including [Linux](https://en.wikipedia.org/wiki/Linux).
+
+vsftpd needs to be installed for external host to FTP to a local host.
+
+run the following to see if vsftpd is installed:
+
+┌──(kali㉿kali)-[~/Desktop]
+**└─$ ftp localhost**
+Trying [::1]:21 ...
+ftp: Can't connect to `::1:21': Connection refused
+Trying 127.0.0.1:21 ...
+ftp: Can't connect to `127.0.0.1:21': Connection refused
+ftp: Can't connect to `localhost:ftp'
+
+# install vsftpd:
+
+┌──(kali㉿kali)-[~/Desktop]
+└─$ sudo apt install vsftpd
+
+# start vsftpd:
+
+┌──(kali㉿kali)-[~/Desktop]
+└─$ service vsftpd start  
+
+# check if it is running:
+
+┌──(kali㉿kali)-[~/Desktop]
+└─$ service vsftpd status
+
+**Now any FTP client can FTP to the above host as it has the vsftpd server running.** 
+
