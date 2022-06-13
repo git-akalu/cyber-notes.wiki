@@ -31,3 +31,40 @@ ftp: Can't connect to `localhost:ftp'
 
 **Now any FTP client can FTP to the above host as it has the vsftpd server running.** 
 
+# ftp like..:
+
+┌──(kali㉿kali)-[~/Desktop]
+
+└─$ ftp 172.19.164.14
+Connected to 172.19.164.14.
+220 (vsFTPd 3.0.3)
+Name (172.19.164.14:kali): "the user name of the remote host"
+331 Please specify the password.
+Password: *password of the remote host"
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> 
+
+# ftp help..?
+
+tp> help
+Commands may be abbreviated.  Commands are:
+
+!               delete          hash            mlsd            pdir            remopts         struct
+$               dir             help            mlst            pls             rename          sunique
+account         disconnect      idle            mode            pmlsd           reset           system
+append          edit            image           modtime         preserve        restart         tenex
+ascii           epsv            lcd             more            progress        rhelp           throttle
+bell            epsv4           less            mput            prompt          rmdir           trace
+binary          epsv6           lpage           mreget          proxy           rstatus         type
+bye             exit            lpwd            msend           put             runique         umask
+case            features        ls              newer           pwd             send            unset
+cd              fget            macdef          nlist           quit            sendport        usage
+cdup            form            mdelete         nmap            quote           set             user
+chmod           ftp             mdir            ntrans          rate            site            verbose
+close           gate            mget            open            rcvbuf          size            xferbuf
+cr              get             mkdir           page            recv            sndbuf          ?
+debug           glob            mls             passive         reget           status
+
+
