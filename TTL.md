@@ -5,7 +5,7 @@ For example: If you ping an Linux Host and there are 12 Hops between, than the T
 ...credit Pyloor stack overflow
 
 Example:
-# Lets ping ipif.org:     ..A Simple Public IP Address API.  https://www.ipify.org/
+Lets ping ipif.org:     ..A Simple Public IP Address API.  https://www.ipify.org/
 
 # ❯ ping ipify.org -c 4
 
