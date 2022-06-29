@@ -5,9 +5,9 @@ For example: If you ping an Linux Host and there are 12 Hops between, than the T
 ...credit Pyloor stack overflow
 
 Example:
-Lets ping ipif.org:     ..A Simple Public IP Address API.  https://www.ipify.org/
+**Lets ping ipif.org: **    ..A Simple Public IP Address API.  https://www.ipify.org/
 
-# ❯ ping ipify.org -c 4
+** ❯ ping ipify.org -c 4**
 
 PING ipify.org (64.185.233.11): 56 data bytes
 64 bytes from 64.185.233.11: icmp_seq=0 ttl=53 time=61.898 ms
@@ -20,7 +20,7 @@ yes its is 11
 
 we can prove by tracing the route: use traceroute(linux) or tracert(windows):
 
-# ❯ traceroute ipify.org
+** ❯ traceroute ipify.org**
 
 traceroute to ipify.org (64.185.233.11), 64 hops max, 52 byte packets
  1  192.168.3.1 (192.168.3.1)  18.486 ms  7.194 ms  5.070 ms
