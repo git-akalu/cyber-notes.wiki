@@ -1,3 +1,7 @@
+[Offensive Security be the resource ](https://sirensecurity.io/blog/home/)
+
+[cobaltstrike user manual](https://hstechdocs.helpsystems.com/manuals/cobaltstrike/current/userguide/content/topics/welcome_main.htm#_Toc65482705)
+
 [bytecode77](https://bytecode77.com/)
 
 [Living Off The Land Binaries and Scripts (and now also Libraries)(LOLBAS)](https://lolbas-project.github.io/)
