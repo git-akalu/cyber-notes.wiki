@@ -1,3 +1,5 @@
+[Blackhat library site](https://nets.ec/Main_Page)
+
 [Coresecurity-corelabs](https://www.coresecurity.com/core-labs/articles)
 
 [Offensive Security be the resource ](https://sirensecurity.io/blog/home/)
