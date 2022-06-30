@@ -1,3 +1,5 @@
+[Coresecurity-corelabs](https://www.coresecurity.com/core-labs/articles)
+
 [Offensive Security be the resource ](https://sirensecurity.io/blog/home/)
 
 [cobaltstrike user manual](https://hstechdocs.helpsystems.com/manuals/cobaltstrike/current/userguide/content/topics/welcome_main.htm#_Toc65482705)
