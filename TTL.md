@@ -19,7 +19,7 @@ PING ipify.org (64.185.233.11): 56 data bytes
 
 
 Here we can see that ttl is 53, what number of hops can we infer?
-Yes its is 11
+Yes it is 11
 
 we can prove by tracing the route: use traceroute(linux) or tracert(windows):
 
