@@ -26,4 +26,24 @@ Due to the completeness of the inner initializer, it can be written in the follo
 
 struct STUDENT he = { "Bond", 3.5, 4, 2012, 12, 21 };
 
+What happens when we apply an “empty” initializer?
+
+strruct STUDENT nobody = {};
+
+Here's the answer:
+
+strcpy(nobody.name, "");
+
+nobody.time = 0.0;
+
+nobody.recent_chapter = 0;
+
+nobody.last_visit.year = 0;
+
+nobody.last_visit.month = 0;
+
+nobody.last_visit.day = 0;
+
+
+
 taken from: edube.org
