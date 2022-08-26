@@ -1,4 +1,4 @@
-# This is a note taken from the Operating Systems Concepts book.
+# This note is taken from the Operating Systems Concepts book.
 
 ## 1.2.3 I/O Structure
 
