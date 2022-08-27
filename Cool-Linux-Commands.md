@@ -1,6 +1,6 @@
 ## hier(hierarchy)  -description of the filesystem hierarchy
 
-## man hier
+man hier
 
 
        /bin   This directory contains executable programs which are needed in single user
