@@ -40,8 +40,11 @@ int main()
 }
 
 akalu@akalu-vm:~/c-TestPrograms$ ./a.out 
+
 PID, 21750
+
 pid, 21751
+
 pid, 0
 
-As you can see from the output, fork() returns two values. one pid is the actual process ID of the child process and the other value is 0 indicating successful creation of the child process.      
+As you can see from the output, fork() returns two values to the parent process: The first pid is the actual process ID of the child process and the other value is 0 indicating successful creation of the child process.      
