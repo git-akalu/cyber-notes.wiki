@@ -29,7 +29,10 @@ Upon successful completion, the fork subroutine returns a value of 0 to the chil
 int main()
 
 {
-        pid_t pid;    //pid_t is just a data type defined in both unistd.h and sys/types.h
+
+/* pid_t is just a data type defined in both unistd.h and sys/types.h see https://github.com/git-akalu/cyber-notes/wiki/Linux-Include-header-files */
+
+        pid_t pid;    
 
         printf("PID, %d\n", getpid());
         /* fork a child process */
