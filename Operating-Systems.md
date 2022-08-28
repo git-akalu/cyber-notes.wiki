@@ -8,3 +8,36 @@ Devices exchange data utilizing bus by interrupt mechanism if it's small data. O
 
 ## 1.3.1 Single Processer Systems
 
+### Fork()
+
+The fork subroutine creates a new process. The new process (child process) is an almost exact copy of the calling process (parent process). The child process inherits the following attributes from the parent process:
+
+Return Values
+Upon successful completion, the fork subroutine returns a value of 0 to the child process and returns the process ID of the child process to the parent process. Otherwise, a value of -1 is returned to the parent process, no child process is created, and the errno global variable is set to indicate the error.
+
+
+#include <sys/types.h>
+#include <stdio.h>
+#include <unistd.h>
+#include <sys/wait.h>
+
+
+int main()
+{
+        pid_t pid;
+
+        printf("PID, %d\n", getpid());
+        /* fork a child process */
+        pid = fork();
+
+        printf("pid, %d\n", pid);
+
+        return 0;
+}
+
+akalu@akalu-vm:~/c-TestPrograms$ ./a.out 
+PID, 21750
+pid, 21751
+pid, 0
+
+As you can see from the output, fork() returns two values. one pid is the actual process ID of the child process and the other value is 0 indicating successful creation of the child process.      
