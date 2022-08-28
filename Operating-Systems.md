@@ -51,4 +51,4 @@ pid, 21751
 
 pid, 0
 
-As you can see from the output, fork() returns two values to the parent process: The first pid is the actual process ID of the child process and the other value is 0 indicating successful creation of the child process.      
+As you can see from the output, fork() returns two values: The first pid is the actual process ID of the child process, which is returned to the parent, and the other value is 0, which is returned to the child, indicating successful creation of the child process.      
