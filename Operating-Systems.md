@@ -7,6 +7,10 @@ Devices exchange data utilizing bus by interrupt mechanism if it's small data. O
 # 1.3 Computer System Architecture
 
 ## 1.3.1 Single Processer Systems
+.
+.
+.
+.
 
 ### Fork()
 
