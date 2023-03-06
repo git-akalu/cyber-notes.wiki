@@ -1,0 +1,1 @@
+https://www.howtogeek.com/657911/how-to-use-the-ip-command-on-linux/#:~:text=scope%20link%3A%20The%20scope%20is%20link%2C%20which%20means,preferred%20route.%20Display%20Information%20for%20a%20Single%20Route
